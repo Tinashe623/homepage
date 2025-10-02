@@ -11,56 +11,77 @@
     />
   </head>
   <body>
-    <!-- Header Section -->
-    <header class="header">
+    <!-- Mobile Menu Backdrop -->
+    <div class="mobile-menu-backdrop"></div>
+
+    <!-- Top Info Bar -->
+    <div class="top-info-bar">
       <div class="container">
-        <div class="header-content">
-          <div class="logo">
-            <img
-              src="./assets/school-logo.jpg"
-              alt="St James Primary Logo"
-              width="50"
-            />
-          </div>
-          <div class="school-name">
-            <h1>St James Zongoro Primary</h1>
-          </div>
-          <div class="contact-info">
-            <p><i class="fas fa-phone"></i> +263 771 234 567</p>
-            <p><i class="fas fa-envelope"></i> info@stjames.edu</p>
+        <div class="top-info-content">
+          <div class="contact-info-list">
+            <span class="contact-item"
+              ><i class="fas fa-phone"></i> 0773211929/0718546070</span
+            >
+            <span class="contact-item"
+              ><i class="fas fa-map-marker-alt"></i> P.O.Box 313 Mutare</span
+            >
+            <span class="contact-item"
+              ><i class="fas fa-envelope"></i> zongoro.primary@gmail.com</span
+            >
           </div>
         </div>
       </div>
-    </header>
+    </div>
 
-    <!-- Navigation -->
-    <nav class="navigation">
+    <!-- Main Header -->
+    <header class="main-header">
       <div class="container">
-        <ul class="nav-menu">
-          <li class="nav-item"><a href="#" class="nav-link active">HOME</a></li>
-          <li class="nav-item"><a href="#" class="nav-link">ABOUT US</a></li>
-          <li class="nav-item"><a href="#" class="nav-link">ADMISSIONS</a></li>
-          <li class="nav-item">
-            <a href="#" class="nav-link">NEWS AND EVENTS</a>
-          </li>
-          <li class="nav-item"><a href="#" class="nav-link">CONTACT US</a></li>
-        </ul>
+        <div class="header-content">
+          <!-- Logo and School Info -->
+          <div class="logo-section">
+            <img
+              src="./assets/school-logo.jpg"
+              alt="St James Primary Logo"
+              class="school-logo"
+            />
+            <div class="school-info">
+              <h1>ST JAMES THE GREAT'S PRIMARY</h1>
+              <p class="school-tagline">Exellent Education For Every Child</p>
+            </div>
+          </div>
+
+          <!-- Navigation Menu -->
+          <nav class="navigation">
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+              <span class="bar"></span>
+              <span class="bar"></span>
+              <span class="bar"></span>
+            </button>
+            <ul class="nav-menu">
+              <li><a href="#" class="nav-link active">Home</a></li>
+              <li><a href="#" class="nav-link">About Us</a></li>
+              <li><a href="#" class="nav-link">Admissions</a></li>
+              <li><a href="#" class="nav-link">News And Events</a></li>
+              <li><a href="#" class="nav-link">Contact Us</a></li>
+            </ul>
+          </nav>
+        </div>
       </div>
-    </nav>
+    </header>
 
     <!-- Hero Section -->
     <section class="hero">
       <div class="hero-overlay"></div>
       <div class="container">
         <div class="hero-content">
-          <h1 class="hero-title">
-            Welcome To St James Zongoro The Great Primary
-          </h1>
-          <h2 class="hero-subtitle">ACADEMIC EXCELLENCE</h2>
+          <h1 class="hero-title">Excellence in Education, Grounded in Faith</h1>
+          <h2 class="hero-subtitle">
+            ST JAMES THE GREAT'S PRIMARY SCHOOL, ZONGORO
+          </h2>
           <p class="hero-description">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-            ad minim veniam, quis nostrud exercitation ullamco laboris.
+            Nurturing young minds with quality education, Christian values, and
+            comprehensive development. We provide a caring environment where
+            every child can flourish academically, spiritually, and socially.
           </p>
           <a href="#" class="cta-button">Learn More</a>
         </div>
@@ -70,27 +91,23 @@
     <!-- About Section -->
     <section class="about-section">
       <div class="container">
-        <h2 class="section-title">Lorem ipsum dolor sit amet</h2>
+        <h2 class="section-title">Welcome to Our School Community</h2>
         <div class="about-content">
           <div class="about-text">
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-              reprehenderit in voluptate velit esse cillum dolore eu fugiat
-              nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-              sunt in culpa qui officia deserunt mollit anim id est laborum.
+              St James Zongoro Primary School, under the Anglican Diocese of
+              Manicaland, has been a cornerstone of quality education in our
+              community for decades. We are committed to nurturing each child's
+              potential through a holistic approach that combines academic
+              excellence with strong moral foundations.
             </p>
             <br />
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-              enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-              reprehenderit in voluptate velit esse cillum dolore eu fugiat
-              nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-              sunt in culpa qui officia deserunt mollit anim id est laborum.
+              Our experienced educators create a supportive learning environment
+              where students develop critical thinking skills, creativity, and
+              confidence. We believe in fostering not just academic achievement,
+              but also character development, preparing our students to become
+              responsible citizens and future leaders.
             </p>
           </div>
         </div>
@@ -146,10 +163,228 @@
       </div>
     </section>
 
+    <!-- Academics Section -->
+    <section class="academics-section">
+      <div class="container">
+        <h2 class="section-title">Academic Excellence</h2>
+        <div class="academics-grid">
+          <div class="academic-card">
+            <div class="academic-icon">
+              <i class="fas fa-book"></i>
+            </div>
+            <h3>Primary Curriculum</h3>
+            <p>
+              Comprehensive Grade 1-7 education following Zimbabwe's national
+              curriculum with enhanced Christian studies and moral education.
+            </p>
+          </div>
+          <div class="academic-card">
+            <div class="academic-icon">
+              <i class="fas fa-microscope"></i>
+            </div>
+            <h3>Science & Technology</h3>
+            <p>
+              Modern science labs and computer facilities to prepare students
+              for the digital age while maintaining practical learning
+              approaches.
+            </p>
+          </div>
+          <div class="academic-card">
+            <div class="academic-icon">
+              <i class="fas fa-language"></i>
+            </div>
+            <h3>Language Programs</h3>
+            <p>
+              English, Shona, and additional language support to develop strong
+              communication skills in our multilingual society.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Life Section -->
+    <section class="student-life-section">
+      <div class="container">
+        <h2 class="section-title">Student Life</h2>
+        <div class="student-life-grid">
+          <div class="life-card">
+            <div class="life-icon">
+              <i class="fas fa-running"></i>
+            </div>
+            <h3>Sports & Athletics</h3>
+            <p>
+              Football, netball, athletics, and other sports to promote physical
+              fitness and teamwork among our students.
+            </p>
+          </div>
+          <div class="life-card">
+            <div class="life-icon">
+              <i class="fas fa-music"></i>
+            </div>
+            <h3>Arts & Music</h3>
+            <p>
+              Choir, drama, art classes, and cultural activities that celebrate
+              creativity and our rich Zimbabwean heritage.
+            </p>
+          </div>
+          <div class="life-card">
+            <div class="life-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Community Service</h3>
+            <p>
+              Teaching students the importance of giving back through various
+              community outreach programs and social responsibility initiatives.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admission Section -->
+    <section class="admission-section">
+      <div class="container">
+        <div class="admission-header">
+          <h2>Join Our School Community</h2>
+          <p>Discover excellence in education at St James Primary School</p>
+        </div>
+
+        <div class="admission-content">
+          <!-- Image Slider -->
+          <div class="admission-slider">
+            <div class="slider-container">
+              <div class="slide active">
+                <img
+                  src="./assets/school-community.jpg"
+                  alt="School Community"
+                  class="slide-image"
+                />
+                <div class="slide-overlay">
+                  <h3>Our School Community</h3>
+                  <p>A diverse and welcoming community of learners</p>
+                </div>
+              </div>
+              <div class="slide">
+                <img
+                  src="./assets/students-classroom.jpg"
+                  alt="Students Learning"
+                  class="slide-image"
+                />
+                <div class="slide-overlay">
+                  <h3>Excellence in Learning</h3>
+                  <p>Quality education with modern teaching methods</p>
+                </div>
+              </div>
+              <div class="slide">
+                <img
+                  src="./assets/students-garden.jpg"
+                  alt="Practical Learning"
+                  class="slide-image"
+                />
+                <div class="slide-overlay">
+                  <h3>Hands On Education</h3>
+                  <p>Learning through practical activities and gardening</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slider Navigation -->
+            <button class="slider-btn prev-btn">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-btn next-btn">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <!-- Slider Indicators -->
+            <div class="slider-indicators">
+              <button class="indicator active" data-slide="0"></button>
+              <button class="indicator" data-slide="1"></button>
+              <button class="indicator" data-slide="2"></button>
+            </div>
+          </div>
+
+          <!-- Admission Information -->
+          <div class="admission-info">
+            <div class="info-cards">
+              <div class="info-card">
+                <div class="card-icon">
+                  <i class="fas fa-user-graduate"></i>
+                </div>
+                <h3>Grade 1-7</h3>
+                <p>Comprehensive primary education from Grade 1 to Grade 7</p>
+              </div>
+
+              <div class="info-card">
+                <div class="card-icon">
+                  <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3>Year-Round Admissions</h3>
+                <p>Applications accepted throughout the academic year</p>
+              </div>
+
+              <div class="info-card">
+                <div class="card-icon">
+                  <i class="fas fa-hand-holding-heart"></i>
+                </div>
+                <h3>Financial Support</h3>
+                <p>Scholarship programs and payment plans available</p>
+              </div>
+            </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- <div class="admission-actions">
+              
+            <div class="admission-steps">
+              <h3><i class="fas fa-clipboard-check" aria-hidden="true"></i> How to Apply</h3>
+              <div class="steps-list">
+                <div class="step">
+                  <div class="step-number">1</div>
+                  <div class="step-content">
+                    <h4>Submit Application</h4>
+                    <p>Complete our online application form or visit the school</p>
+                  </div>
+                </div>
+                
+                <div class="step">
+                  <div class="step-number">2</div>
+                  <div class="step-content">
+                    <h4>School Visit</h4>
+                    <p>Schedule a tour to meet our staff and see our facilities</p>
+                  </div>
+                </div>
+                
+                <div class="step">
+                  <div class="step-number">3</div>
+                  <div class="step-content">
+                    <h4>Enrollment</h4>
+                    <p>Complete enrollment and begin your educational journey</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+              <a href="#" class="apply-btn">Apply Now</a>
+              <a href="#" class="tour-btn">Schedule Tour</a>
+              <div class="contact-info">
+                <p><i class="fas fa-phone"></i> Call us: 0773211929</p>
+                <p>
+                  <i class="fas fa-envelope"></i> Email:
+                  zongoro.primary@gmail.com
+                </p>
+              </div>
+            </div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Features Section -->
     <section class="features-section">
       <div class="container">
-        <h2 class="section-title">Our Core Values</h2>
+        <h2 class="section-title">Why Choose St James?</h2>
         <div class="features-grid">
           <div class="feature-card">
             <div class="feature-icon">
@@ -193,15 +428,13 @@
       <div class="container">
         <div class="footer-content">
           <div class="footer-section">
-            <h4>St James Primary</h4>
+            <h4>St James Zongoro Primary</h4>
             <p>
-              ut amet, consectetur adipiscing elit, sed do eiusmod tempor
-              incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-              veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
-              ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-              voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-              Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
-              officia deserunt mollit anim id est laborum.
+              Anglican Diocese of Manicaland | Established as a beacon of
+              educational excellence, we continue our mission to provide quality
+              Christian education that shapes young minds and hearts. Our
+              commitment extends beyond academics to developing well-rounded
+              individuals ready to serve their community.
             </p>
             <div class="social-links">
               <a href="#" class="social-link"
@@ -244,5 +477,164 @@
         </div>
       </div>
     </footer>
+
+    <script>
+      // Mobile menu toggle functionality
+document.addEventListener("DOMContentLoaded", function () {
+  const mobileToggle = document.querySelector(".mobile-menu-toggle");
+  const navMenu = document.querySelector(".nav-menu");
+  const backdrop = document.querySelector(".mobile-menu-backdrop");
+
+  function toggleMobileMenu() {
+    const isActive = !navMenu.classList.contains("active");
+    navMenu.classList.toggle("active", isActive);
+    mobileToggle.classList.toggle("active", isActive);
+    backdrop.classList.toggle("active", isActive);
+
+    // Prevent body scroll when menu is open
+    document.body.style.overflow = isActive ? "hidden" : "";
+  }
+
+  function closeMobileMenu() {
+    navMenu.classList.remove("active");
+    mobileToggle.classList.remove("active");
+    backdrop.classList.remove("active");
+    document.body.style.overflow = "";
+  }
+
+  if (mobileToggle && navMenu && backdrop) {
+    mobileToggle.addEventListener("click", function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      toggleMobileMenu();
+    });
+
+    // Close when clicking backdrop
+    backdrop.addEventListener("click", closeMobileMenu);
+
+    // Close when clicking nav links (mobile UX)
+    navMenu.addEventListener("click", function (e) {
+      if (e.target.classList.contains("nav-link")) {
+        closeMobileMenu();
+      }
+    });
+  }
+
+  // Close mobile menu when clicking outside
+  document.addEventListener("click", function (event) {
+    if (
+      !event.target.closest(".navigation") &&
+      !event.target.closest(".mobile-menu-toggle")
+    ) {
+      closeMobileMenu();
+    }
+  });
+
+  // Prevent nav clicks from bubbling to document
+  const navigation = document.querySelector(".navigation");
+  if (navigation) {
+    navigation.addEventListener("click", function (e) {
+      e.stopPropagation();
+    });
+  }
+
+  // Close menu on escape key
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      closeMobileMenu();
+    }
+  });
+
+  // ===== IMAGE SLIDER FUNCTIONALITY =====
+  const slides = document.querySelectorAll(".slide");
+  const indicators = document.querySelectorAll(".indicator");
+  const prevBtn = document.querySelector(".prev-btn");
+  const nextBtn = document.querySelector(".next-btn");
+  let currentSlide = 0;
+  let slideInterval;
+
+  if (slides.length > 0) {
+    // Function to show specific slide
+    function showSlide(index) {
+      slides.forEach((slide) => slide.classList.remove("active"));
+      indicators.forEach((indicator) => indicator.classList.remove("active"));
+
+      slides[index].classList.add("active");
+      if (indicators[index]) indicators[index].classList.add("active");
+
+      currentSlide = index;
+    }
+
+    // Function to go to next slide
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    // Function to go to previous slide
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    // Auto-slide functionality
+    function startAutoSlide() {
+      if (slideInterval) clearInterval(slideInterval);
+      slideInterval = setInterval(nextSlide, 5000); // Change slide every 5 seconds
+    }
+
+    function stopAutoSlide() {
+      if (slideInterval) clearInterval(slideInterval);
+    }
+
+    // Event listeners for navigation buttons
+    if (nextBtn) {
+      nextBtn.addEventListener("click", function () {
+        stopAutoSlide();
+        nextSlide();
+        setTimeout(startAutoSlide, 1000);
+      });
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", function () {
+        stopAutoSlide();
+        prevSlide();
+        setTimeout(startAutoSlide, 1000);
+      });
+    }
+
+    // Event listeners for indicators
+    indicators.forEach((indicator, index) => {
+      indicator.addEventListener("click", function () {
+        stopAutoSlide();
+        showSlide(index);
+        setTimeout(startAutoSlide, 1000);
+      });
+    });
+
+    // Pause auto-slide on hover
+    const slider = document.querySelector(".admission-slider");
+    if (slider) {
+      slider.addEventListener("mouseenter", stopAutoSlide);
+      slider.addEventListener("mouseleave", startAutoSlide);
+    }
+
+    // Initialize to the first slide and start
+    showSlide(0);
+    startAutoSlide();
+
+    // Pause when tab not visible
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) {
+        stopAutoSlide();
+      } else {
+        startAutoSlide();
+      }
+    });
+  }
+});
+
+    </script>
   </body>
 </html>
